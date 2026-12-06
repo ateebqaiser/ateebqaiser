@@ -57,7 +57,7 @@
   <a href="https://www.linkedin.com/in/ateeb-qaiser"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <!-- HOW TO ADD A LINK LATER: remove the comment marks at the start and end of a line below, then replace YOUR-...-LINK with your real link -->
   <!-- <a href="YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
-  <!-- <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> -->
+  <a href="mailto:buildwithateeb@gmail.com"><img src="https://img.shields.io/badge/buildwithateeb%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- <a href="YOUR-FIVERR-LINK"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a> -->
   <!-- <a href="YOUR-UPWORK-LINK"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a> -->
   <!-- <a href="YOUR-X-LINK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a> -->
