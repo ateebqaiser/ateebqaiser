@@ -1,97 +1,37 @@
-<!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ateeb%20Qaiser&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Automation%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi,%20It%27s%20Ateeb%20%F0%9F%91%8B&fontSize=50&fontColor=ffffff&fontAlignY=40&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=I+build+AI+Chatbots+%F0%9F%A4%96;I+build+AI+Agents+%F0%9F%A7%A0;I+automate+workflows+with+n8n+%E2%9A%A1;I+build+CRMs+%26+Web+Apps+%F0%9F%8C%90" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI+Automation+%26+Full-Stack+Developer;I+build+AI+Chatbots+%26+AI+Agents+%F0%9F%A4%96;I+automate+workflows+with+n8n+%E2%9A%A1;I+build+CRMs+%26+Web+Apps+%F0%9F%8C%90" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ateeb-qaiser"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ateebqaiser&style=for-the-badge&color=00d9ff&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Jobs-success?style=for-the-badge" />
+  🎓 Final-year BSCS &nbsp;·&nbsp; 📍 Lahore, Pakistan &nbsp;·&nbsp; 💼 Open to freelance & jobs
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-- 🤖 I turn boring, repetitive business work into **smart AI automation**
-- 🧠 I build **AI chatbots & AI agents** that talk to customers and do real tasks
-- ⚡ I connect apps & automate workflows with **n8n**
-- 📊 I build **CRMs & full-stack web apps** from database to deployment
+### 🔥 About Me
+- 🤖 I turn repetitive business work into **AI automation**: chatbots, agents & **n8n** workflows
+- 📊 I build **CRMs & full-stack web apps**, from database to deployment
 - 🔨 Currently building: **an AI-powered business website with a support chatbot**
-- 🎓 Final-year **BSCS** student · 📍 Lahore, Pakistan 🇵🇰
-- 💬 Ask me about **AI automation, MERN stack, PostgreSQL**
-
-<br clear="right"/>
 
 ---
 
-## 🚀 What I Can Build For You
+### 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <h3>🤖</h3>
-      <b>AI Chatbots</b><br/>
-      <sub>Support bots for your website that answer customers 24/7</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>🧠</h3>
-      <b>AI Agents</b><br/>
-      <sub>Smart assistants that handle repetitive tasks for you</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>⚡</h3>
-      <b>n8n Automation</b><br/>
-      <sub>Connect forms, email, WhatsApp & sheets and automate the flow</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>📊</h3>
-      <b>CRMs & Web Apps</b><br/>
-      <sub>Customers, orders & sales in one clean dashboard</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center"><b>Frontend · Backend · Databases · Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,nodejs,express,py,mongodb,postgres,git,github,vscode,vercel&perline=13" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=600&color=EA4B71&center=true&vCenter=true&width=600&lines=%E2%9A%9B%EF%B8%8F+React+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS;%F0%9F%9F%A2+Node.js+%C2%B7+Express+%C2%B7+Python;%F0%9F%97%84%EF%B8%8F+PostgreSQL+%C2%B7+MongoDB+%C2%B7+SQL;%F0%9F%A4%96+AI+Chatbots+%C2%B7+AI+Agents+%C2%B7+n8n" />
 </p>
 
-<p align="center"><b>AI & Automation</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/AI_Chatbots-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge&logo=robotframework&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=react,js,nodejs,express,py,postgres,mongodb,git,github,vercel" />
 </p>
 
 ---
 
-## 🔥 Currently Working On
-
-```js
-const ateeb = {
-  role: "AI Automation & Full-Stack Developer",
-  building: "AI-powered business website + support chatbot",
-  learning: ["AI Agents", "n8n workflows", "PostgreSQL"],
-  stack: ["React", "Node.js", "Express", "MongoDB", "PostgreSQL"],
-  openTo: ["Freelance", "Internships", "Junior Roles"],
-};
-```
-
----
-
-## 📫 Let's Connect
+### 📫 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ateeb-qaiser"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -105,9 +45,6 @@ const ateeb = {
   <!-- <a href="YOUR-INSTAGRAM-LINK"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> -->
 </p>
 
-<p align="center"><i>💬 Have a business task that eats your time? Let's automate it.</i></p>
-
-<!-- ================= FOOTER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
 </p>
