@@ -1,81 +1,113 @@
-# Hi, I'm Ateeb Qaiser 👋
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ateeb%20Qaiser&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Automation%20%26%20Full-Stack%20Developer&descAlignY=60&descSize=18&animation=fadeIn" />
+</p>
 
-**AI Automation & Full-Stack Developer** from Lahore, Pakistan 🇵🇰
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=I+build+AI+Chatbots+%F0%9F%A4%96;I+build+AI+Agents+%F0%9F%A7%A0;I+automate+workflows+with+n8n+%E2%9A%A1;I+build+CRMs+%26+Web+Apps+%F0%9F%8C%90" alt="Typing SVG" />
+</p>
 
-I build **AI chatbots, AI agents and smart CRMs** for businesses, as complete web applications with a solid backend, a clean frontend and AI built in.
-
-- 🤖 Focused on **AI automation**: chatbots, AI agents, and business workflows with **n8n**
-- 🌐 Building full-stack web apps with **React, Node.js and SQL/NoSQL databases**
-- 🔨 Currently building: **an AI-powered business website with a customer-support chatbot**
-- 🎓 Final-year BSCS student
-- 💼 Open to **freelance projects, internships and junior roles**
+<p align="center">
+  <a href="https://www.linkedin.com/in/ateeb-qaiser"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ateebqaiser&style=for-the-badge&color=00d9ff&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/Open_to-Freelance_%26_Jobs-success?style=for-the-badge" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-**AI & Automation**
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-![Chatbots](https://img.shields.io/badge/AI_Chatbots-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge&logo=robotframework&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- 🤖 I turn boring, repetitive business work into **smart AI automation**
+- 🧠 I build **AI chatbots & AI agents** that talk to customers and do real tasks
+- ⚡ I connect apps & automate workflows with **n8n**
+- 📊 I build **CRMs & full-stack web apps** from database to deployment
+- 🔨 Currently building: **an AI-powered business website with a support chatbot**
+- 🎓 Final-year **BSCS** student · 📍 Lahore, Pakistan 🇵🇰
+- 💬 Ask me about **AI automation, MERN stack, PostgreSQL**
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<br clear="right"/>
 
 ---
 
 ## 🚀 What I Can Build For You
 
-| Service | What you get |
-|---|---|
-| 🤖 **AI Chatbots** | Customer-support bots for your website that answer questions 24/7 |
-| 🧠 **AI Agents** | Smart assistants that automate repetitive business tasks |
-| ⚡ **Workflow Automation (n8n)** | Connect your apps (forms, email, WhatsApp, sheets) and automate tasks without manual work |
-| 📊 **CRM Systems** | Manage customers, orders and sales in one dashboard |
-| 🌐 **Web Applications** | Complete full-stack apps, from database to deployment |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>🤖</h3>
+      <b>AI Chatbots</b><br/>
+      <sub>Support bots for your website that answer customers 24/7</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🧠</h3>
+      <b>AI Agents</b><br/>
+      <sub>Smart assistants that handle repetitive tasks for you</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>⚡</h3>
+      <b>n8n Automation</b><br/>
+      <sub>Connect forms, email, WhatsApp & sheets and automate the flow</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>📊</h3>
+      <b>CRMs & Web Apps</b><br/>
+      <sub>Customers, orders & sales in one clean dashboard</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center"><b>Frontend · Backend · Databases · Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,nodejs,express,py,mongodb,postgres,git,github,vscode,vercel&perline=13" />
+</p>
+
+<p align="center"><b>AI & Automation</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Chatbots-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge&logo=robotframework&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+</p>
+
+---
+
+## 🔥 Currently Working On
+
+```js
+const ateeb = {
+  role: "AI Automation & Full-Stack Developer",
+  building: "AI-powered business website + support chatbot",
+  learning: ["AI Agents", "n8n workflows", "PostgreSQL"],
+  stack: ["React", "Node.js", "Express", "MongoDB", "PostgreSQL"],
+  openTo: ["Freelance", "Internships", "Junior Roles"],
+};
+```
 
 ---
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ateeb-qaiser)
-<!-- HOW TO ADD A LINK LATER: on the badge line, remove the comment marks at the start and end, then replace YOUR-...-LINK with your real link -->
-<!-- PORTFOLIO -->
-<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR-PORTFOLIO-LINK) -->
-<!-- EMAIL -->
-<!-- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL) -->
-<!-- FIVERR -->
-<!-- [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](YOUR-FIVERR-LINK) -->
-<!-- UPWORK -->
-<!-- [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](YOUR-UPWORK-LINK) -->
-<!-- X / TWITTER -->
-<!-- [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](YOUR-X-LINK) -->
-<!-- YOUTUBE -->
-<!-- [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](YOUR-YOUTUBE-LINK) -->
-<!-- INSTAGRAM -->
-<!-- [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR-INSTAGRAM-LINK) -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/ateeb-qaiser"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <!-- HOW TO ADD A LINK LATER: remove the comment marks at the start and end of a line below, then replace YOUR-...-LINK with your real link -->
+  <!-- <a href="YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> -->
+  <!-- <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> -->
+  <!-- <a href="YOUR-FIVERR-LINK"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a> -->
+  <!-- <a href="YOUR-UPWORK-LINK"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a> -->
+  <!-- <a href="YOUR-X-LINK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a> -->
+  <!-- <a href="YOUR-YOUTUBE-LINK"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a> -->
+  <!-- <a href="YOUR-INSTAGRAM-LINK"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> -->
+</p>
 
-💬 Have a project in mind? Reach out on LinkedIn. I'd love to help automate your business.
+<p align="center"><i>💬 Have a business task that eats your time? Let's automate it.</i></p>
+
+<!-- ================= FOOTER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+</p>
