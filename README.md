@@ -13,16 +13,12 @@
 
 <br/>
 
-<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
 ### 🚀 About Me
 
 - 🤖 I build **AI chatbots & AI agents** that handle real business tasks
 - ⚡ I automate workflows with **n8n**: forms, email, WhatsApp, sheets
 - 📊 I build **CRMs & full-stack web apps**, from database to deployment
 - 🔨 Now building: **an AI-powered business website with a support chatbot**
-
-<br clear="right"/>
 
 ### 🛠️ Tech Stack
 
@@ -35,6 +31,22 @@
   <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=flat-square&logo=robotframework&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+</p>
+
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ateebqaiser&theme=tokyonight&hide_border=true" />
+</p>
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ateebqaiser/ateebqaiser/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ateebqaiser/ateebqaiser/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/ateebqaiser/ateebqaiser/output/github-snake.svg" />
+  </picture>
 </p>
 
 ### 📫 Let's Connect
