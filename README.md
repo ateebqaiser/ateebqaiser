@@ -2,7 +2,7 @@
 <h3 align="center">AI Automation & Full-Stack Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=480&lines=Building+AI+Chatbots+%26+AI+Agents;Automating+workflows+with+n8n;Crafting+CRMs+%26+Full-Stack+Web+Apps" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=480&lines=Building+AI+Chatbots+%26+AI+Agents;Building+AI+Calling+Agents+%F0%9F%93%9E;Automating+workflows+with+n8n;Crafting+CRMs+%26+Full-Stack+Web+Apps" />
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 ### 🚀 About Me
 
 - 🤖 I build **AI chatbots & AI agents** that handle real business tasks
+- 📞 I build **AI calling agents** that answer calls, book appointments & follow up with customers
 - ⚡ I automate workflows with **n8n**: forms, email, WhatsApp, sheets
 - 📊 I build **CRMs & full-stack web apps**, from database to deployment
 - 🔨 Now building: **an AI-powered business website with a support chatbot**
@@ -29,6 +30,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/AI_Chatbots-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=flat-square&logo=robotframework&logoColor=white" />
+  <img src="https://img.shields.io/badge/📞_AI_Calling_Agents-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
 </p>
